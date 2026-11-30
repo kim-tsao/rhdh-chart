@@ -4,6 +4,6 @@ dependencies:
   version: 2.40.0
 - name: backstage
   repository: file://./vendor/backstage/charts/backstage/
-  version: 2.8.0
-digest: sha256:3a285e9b4bb569e1138a09ca0d894f1d09ec053d27901913dbed5a151c591fab
-generated: "2026-06-01T04:30:43.114289007Z"
+  version: 2.12.0
+digest: sha256:54aadb43f41147c6f6d9f7949b828be6633995c68edf2354de88bb1f3a0955d0
+generated: "2026-11-30T13:11:34.333285305Z"
